@@ -321,6 +321,38 @@ Description: 锁屏界面一个电池信息模块，点击可以复制设备电�
 Name: BatteryEstimate
 Author: SuSu
 
+Package: com.susu.suanimation
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: SuSu
+Installed-Size: 348
+Filename: debs/com.susu.suanimation_1.0.0_iphoneos-arm64.deb
+Size: 12030
+MD5sum: 5b280b41b911bd450e80a39554beccca
+SHA1: 489f49708e18ff1ddab6f871a8ebf99ce0ae3598
+SHA256: d35db7fab98fdd6a3d7b307ad49159d081f99fb06b2594b2b48fba0dceea71e0
+SHA512: 087808a7e03e72f06d38247ed5d608e4e669f35142cbb1e54f6455ebc13c5b98e0d74432cec14731258db60a6ba8293e2177687ced794094bf20e2b66a7b1809
+Description: 系统动画和切换器缩放增强
+Name: SuAnimation
+Author: SuSu
+
+Package: com.susu.suanimation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: SuSu
+Installed-Size: 348
+Filename: debs/com.susu.suanimation_1.0.0_iphoneos-arm64e.deb
+Size: 11962
+MD5sum: ac09ca88017d9c52e1db73231de3c5c6
+SHA1: caf0c9d52d9b78109862315761d760d8d9fdd4ed
+SHA256: 8b0b509bf8ac5ebd279ed9b8e725828585cf8c9f08023473c758ca805c550459
+SHA512: b7cbed03e850d2f64a410d477958acf6d0f33be91b62cd6d248be5bff2a1df2be9991d7ff65758a0c606e52da7a51560b052b00ab9257c78fe87547a32611589
+Description: 系统动画和切换器缩放增强
+Name: SuAnimation
+Author: SuSu
+
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64
 Version: 1.1-9
