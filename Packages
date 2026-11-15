@@ -71,6 +71,24 @@ Description: 解锁全部功能
 Name: 快捷面板
 Author: zooah212
 
+Package: com.zooah.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.1-4
+Section: Tweaks
+Maintainer: zooah212
+Installed-Size: 7924
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/SwipeDeck-0.6.1-2破解版.deb
+Size: 2566740
+MD5sum: c704a8329791ff116d075859b1de6705
+SHA1: b30a5947f15c197c3683206554577e0adcf3b691
+SHA256: d64f35c45578e81a2eb1e10cfcede77c43b87544e7f1e0ca85198a8a68833bb3
+SHA512: 638ba1c2a9eaef07a71065612436f7f01be062ea566a1fdcee8e2481f182821eb191439e7d99b3e444af371b77b5c97a9e3e74376fc3c5a55ba56571119b3b56
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Name: SwipeDeck - 快捷助手
+Author: zooah212
+
 Package: com.wkk.wechatx
 Architecture: iphoneos-arm64e
 Version: 2.4-4
