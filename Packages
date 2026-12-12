@@ -371,6 +371,25 @@ Name: CopylogX
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.dialguardx
+Architecture: iphoneos-arm64
+Version: 1.0-8
+Section: Tweaks
+Maintainer: 🐶陈庆
+Installed-Size: 1668
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64.deb
+Size: 247440
+MD5sum: 444c94135f80e0b1c135707e50e80b54
+SHA1: 28b71dc942c68e166b73a21a4c824a59a6196a4f
+SHA256: 67645d09f3eb696dbf7cdbccafcf981e83764dc2f1ff0ec8653115a314fb2a80
+SHA512: 2fb5e45dd21594c127514ff01db53c32f28474912c64edb054b2ac8ac3c02fb47edade85dc8eb30f11b3c72c1bc6dd08f45ace2cd3f949241ce868b22c608959
+Description: 电话短信拦截与录音。
+Name: DialGuardX
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/call.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
 Package: com.wkk.glasssuitex
 Architecture: iphoneos-arm64
 Version: 1.1-2
