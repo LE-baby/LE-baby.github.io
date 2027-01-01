@@ -17,6 +17,27 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
+Version: 1.0.0+scrollshot2.1.bridge15
+Section: 工具
+Maintainer: Ntonia
+Installed-Size: 11588
+Provides: com.ntonia.scrollshotcc (= 2.1)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4), com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools, com.ntonia.scrollshotcc
+Replaces: com.netskao.screenshottools, com.ntonia.scrollshotcc
+Filename: debs/ScreenshotTools_1.0.0_scrollshot2.1.bridge15_RootHide_merged.deb
+Size: 6150036
+MD5sum: a16357209ade9f3f8e3f1a6d7b57dff0
+SHA1: c1dd57ed26583a77849d273c3ece6305d45e22d5
+SHA256: c83d2547007b504c94ac8b454cad17849a7e699ca00a14f93552e324d52d7cfb
+SHA512: 6b86326838efa46f3847194196981cc644e0a59e3ac5414954ca81325982fa98616b618d2e9fda0c442af0820be5e4d5bd559e1dd1b9d6bea2dce992844c507e
+Description: 截图工具 - 自用
+Name: ScreenshotTools
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+
 Package: com.zooah.swipedeck
 Architecture: iphoneos-arm64e
 Version: 0.3.9-16
