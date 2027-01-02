@@ -177,21 +177,21 @@ Firmware: >= 14.0
 
 Package: com.qy.mlgm.clippa
 Architecture: iphoneos-arm64e
-Version: 5.2.0+url1
+Version: 5.2.0+url1.haptic2
 Priority: optional
 Maintainer: L.E
-Installed-Size: 45905
+Installed-Size: 45672
 Provides: org.example.clippa.kbai.bridge (= 0.0.10)
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa, org.example.clippa.kbai.bridge
 Replaces: com.mlgm.clippa, org.example.clippa.kbai.bridge
-Filename: debs/com.qy.mlgm.clippa_5.2.0_url1_iphoneos-arm64e.deb
-Size: 37202388
-MD5sum: d77a3bd1957a2900f451538007b9d96b
-SHA1: 35a823163a58ad5cf2f23339925003c4d63e3557
-SHA256: 4ead153356134f90db6a8625b21d8dda8f5b299b46a08de8403b8fccaf2515be
-SHA512: d3c130c19a5d6b4687511c00d6aa82c88bfde6b4edee4edd13ee6deb2377d393084d7f231b83e03aad3200977444c652a5d8f0db930800d055d025295076afa7
+Filename: debs/com.qy.mlgm.clippa_5.2.0+url1.haptic2_iphoneos-arm64e.deb
+Size: 37207168
+MD5sum: 7ce8a8ef14ce182899bf5cf0da567c3a
+SHA1: cd3a26e248bcf35cd3207441270268136a711b68
+SHA256: f418cc30c188bc594ddb16b4e197f9d05d80945596e744497af516b354f8a5c8
+SHA512: 0889d96a33137c78eea2dbebd44fe25dcdc102d1b51ac06746c1c92c9116a367c206694afd3a52b42dac469dd1d2f2675d674a130878c6203e0911d251f311a2
 Section: Tweaks
 Description: L.E自用第一版
 Name: Clippa
